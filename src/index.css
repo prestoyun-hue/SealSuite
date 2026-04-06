@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --color-on-primary-fixed-variant: #003da9;
+  --color-on-error: #ffffff;
+  --color-surface-container: #e7eefd;
+  --color-secondary-fixed: #dce3f1;
+  --color-on-secondary-fixed: #151c26;
+  --color-inverse-on-surface: #ebf1ff;
+  --color-surface-bright: #f8f9ff;
+  --color-on-secondary: #ffffff;
+  --color-primary-container: #1664ff;
+  --color-surface-tint: #0052dd;
+  --color-error: #ba1a1a;
+  --color-secondary-container: #d9e0ef;
+  --color-on-tertiary-fixed-variant: #464748;
+  --color-tertiary-container: #717172;
+  --color-on-tertiary-container: #f8f6f7;
+  --color-primary-fixed: #dbe1ff;
+  --color-secondary: #585f6b;
+  --color-background: #f8f9ff;
+  --color-on-surface-variant: #424656;
+  --color-tertiary-fixed-dim: #c7c6c7;
+  --color-surface-container-high: #e2e8f7;
+  --color-surface-container-highest: #dce3f1;
+  --color-on-error-container: #93000a;
+  --color-primary: #004dd0;
+  --color-surface: #f8f9ff;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-secondary-fixed-variant: #404753;
+  --color-surface-dim: #d3dae9;
+  --color-tertiary: #58595a;
+  --color-on-tertiary: #ffffff;
+  --color-outline: #737687;
+  --color-on-primary-container: #f7f6ff;
+  --color-on-tertiary-fixed: #1b1c1d;
+  --color-on-primary: #ffffff;
+  --color-secondary-fixed-dim: #c0c7d5;
+  --color-on-secondary-container: #5c636f;
+  --color-surface-container-low: #eff3ff;
+  --color-outline-variant: #c3c6d8;
+  --color-surface-variant: #dce3f1;
+  --color-inverse-surface: #2a313c;
+  --color-on-surface: #151c26;
+  --color-inverse-primary: #b4c5ff;
+  --color-on-primary-fixed: #00174c;
+  --color-tertiary-fixed: #e3e2e3;
+  --color-on-background: #151c26;
+  --color-error-container: #ffdad6;
+  --color-primary-fixed-dim: #b4c5ff;
+  
+  --radius: 0.125rem;
+  --radius-lg: 0.25rem;
+  --radius-xl: 0.5rem;
+  --radius-full: 0.75rem;
+
+  --font-sans: 'Pretendard Variable', 'Pretendard', 'Inter', -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue', 'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', sans-serif;
+  --font-body: 'Plus Jakarta Sans', 'Noto Sans KR', sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface antialiased font-sans;
+  }
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  display: inline-block;
+  vertical-align: middle;
+}
+.security-pulse {
+  position: relative;
+}
+.security-pulse::after {
+  content: '';
+  position: absolute;
+  inset: -10px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0, 77, 208, 0.1) 0%, transparent 70%);
+  animation: pulse 4s ease-in-out infinite;
+  z-index: -1;
+}
+.security-pulse-dlp {
+  background: radial-gradient(circle, rgba(22, 100, 255, 0.1) 0%, rgba(22, 100, 255, 0) 70%);
+}
+.text-gradient {
+  background: linear-gradient(135deg, #004dd0 0%, #1664ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.glass-card {
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.8);
+}
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 0.3; }
+  50% { transform: scale(1.5); opacity: 0.6; }
+}
+
