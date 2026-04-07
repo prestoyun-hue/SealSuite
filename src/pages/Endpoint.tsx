@@ -14,7 +14,7 @@ export default function Endpoint() {
           <div className="text-xl font-extrabold tracking-tight text-slate-900 dark:text-slate-50 flex items-center gap-2">
             <Link to="/" className="hover:opacity-80 transition-opacity"><img src="https://www.sealsuite.com/optimized/640-sealsuite-logo-w-name.d7ad34d0.png" alt="SealSuite" className="h-8" referrerPolicy="no-referrer" /></Link>
             <span className="text-slate-400 text-lg font-medium">&gt;</span>
-            <span>Endpoint Security</span>
+            <span>Endpoint Management</span>
           </div>
           <div className="flex items-center gap-6 ml-auto">
             <div className="hidden md:flex gap-6 items-center">
@@ -27,7 +27,7 @@ export default function Endpoint() {
                 </button>
                 <div className="absolute top-full right-0 mt-2 w-56 bg-surface-container-lowest rounded-xl shadow-xl border border-outline-variant/20 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 flex flex-col py-2">
                   <Link to="/iam" className="px-4 py-2.5 text-sm font-medium text-on-surface hover:bg-surface-container hover:text-primary transition-colors">IAM</Link>
-                  <Link to="/endpoint" className="px-4 py-2.5 text-sm font-medium text-on-surface hover:bg-surface-container hover:text-primary transition-colors">Endpoint Security</Link>
+                  <Link to="/endpoint" className="px-4 py-2.5 text-sm font-medium text-on-surface hover:bg-surface-container hover:text-primary transition-colors">Endpoint Management</Link>
                   <Link to="/dlp" className="px-4 py-2.5 text-sm font-medium text-on-surface hover:bg-surface-container hover:text-primary transition-colors">DLP &amp; AI Security</Link>
                   <Link to="/ztna" className="px-4 py-2.5 text-sm font-medium text-on-surface hover:bg-surface-container hover:text-primary transition-colors">ZTNA &amp; SD-WAN</Link>
                   <Link to="/dynamic" className="px-4 py-2.5 text-sm font-medium text-on-surface hover:bg-surface-container hover:text-primary transition-colors">AI Dynamic Control</Link>
@@ -44,7 +44,7 @@ export default function Endpoint() {
         <section className="relative min-h-[700px] flex items-center overflow-hidden px-8 py-16">
           <div className="max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-center w-full">
             <div className="z-10 lg:col-span-7">
-              <span className="inline-block px-4 py-1.5 mb-6 text-xs font-bold tracking-widest text-primary bg-surface-container-high rounded-full uppercase">Endpoint Security</span>
+              <span className="inline-block px-4 py-1.5 mb-6 text-xs font-bold tracking-widest text-primary bg-surface-container-high rounded-full uppercase">Endpoint Management</span>
               <h1 className="text-5xl lg:text-6xl font-extrabold text-on-background leading-[1.2] tracking-tight mb-6 break-keep">
                 모든 장치를 위한 철벽 보안,<br/>씰스위트 엔드포인트
               </h1>
@@ -58,7 +58,7 @@ export default function Endpoint() {
             </div>
             <div className="relative lg:col-span-5 flex items-center justify-center">
               <div className="absolute -top-24 -right-24 w-96 h-96 bg-primary/10 rounded-full blur-3xl"></div>
-              <img alt="Endpoint Security Visualization" className="relative z-10 w-full h-auto object-contain" src="https://www.sealsuite.com/optimized/home-product-summary-2.9f1dfea8.png" />
+              <img alt="Endpoint Management Visualization" className="relative z-10 w-full h-auto object-contain" src="https://www.sealsuite.com/optimized/home-product-summary-2.9f1dfea8.png" />
             </div>
           </div>
         </section>

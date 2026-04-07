@@ -25,7 +25,7 @@ export default function Home() {
                 </button>
                 <div className="absolute top-full right-0 mt-2 w-56 bg-surface-container-lowest rounded-xl shadow-xl border border-outline-variant/20 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 flex flex-col py-2">
                   <Link to="/iam" className="px-4 py-2.5 text-sm font-medium text-on-surface hover:bg-surface-container hover:text-primary transition-colors">IAM</Link>
-                  <Link to="/endpoint" className="px-4 py-2.5 text-sm font-medium text-on-surface hover:bg-surface-container hover:text-primary transition-colors">Endpoint Security</Link>
+                  <Link to="/endpoint" className="px-4 py-2.5 text-sm font-medium text-on-surface hover:bg-surface-container hover:text-primary transition-colors">Endpoint Management</Link>
                   <Link to="/dlp" className="px-4 py-2.5 text-sm font-medium text-on-surface hover:bg-surface-container hover:text-primary transition-colors">DLP &amp; AI Security</Link>
                   <Link to="/ztna" className="px-4 py-2.5 text-sm font-medium text-on-surface hover:bg-surface-container hover:text-primary transition-colors">ZTNA &amp; SD-WAN</Link>
                   <Link to="/dynamic" className="px-4 py-2.5 text-sm font-medium text-on-surface hover:bg-surface-container hover:text-primary transition-colors">AI Dynamic Control</Link>
@@ -146,7 +146,7 @@ export default function Home() {
               <div className="w-12 h-12 bg-surface-container rounded-full flex items-center justify-center mb-6">
                 <span className="material-symbols-outlined text-primary">devices</span>
               </div>
-              <h3 className="text-2xl font-extrabold mb-4">Endpoint Security</h3>
+              <h3 className="text-2xl font-extrabold mb-4">Endpoint Management</h3>
               <p className="text-on-surface-variant font-medium mb-6 leading-relaxed flex-grow">Multi-OS를 지원하는 통합 관리 시스템. 모바일 기기 관리(MDM)와 자동 패치 관리를 지원합니다.</p>
               <ul className="space-y-2 text-sm text-on-surface-variant font-bold mb-6">
                 <li className="flex items-center gap-2"><span className="material-symbols-outlined text-lg text-primary">check_circle</span> Multi-OS support</li>
