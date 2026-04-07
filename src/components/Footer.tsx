@@ -5,9 +5,14 @@ export default function Footer() {
     <footer className="bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800">
       <div className="max-w-7xl mx-auto px-8 py-12">
         <div className="flex flex-col md:flex-row justify-between items-start gap-12">
-          {/* Left side: Company Name */}
-          <div className="text-3xl font-extrabold tracking-tight text-slate-900 dark:text-slate-50">
-            TREST
+          {/* Left side: Company Name & Intro */}
+          <div className="flex flex-col gap-4 max-w-sm">
+            <div className="text-3xl font-extrabold tracking-tight text-slate-900 dark:text-slate-50">
+              TREST
+            </div>
+            <p className="text-sm font-medium text-slate-600 dark:text-slate-400 leading-relaxed break-keep">
+              TЯEST는 단순한 보안 서비스를 넘어, 기술과 신뢰가 만나는 지점에서의 '안심(Rest)'을 제공합니다.
+            </p>
           </div>
 
           {/* Right side: Contact Info */}
