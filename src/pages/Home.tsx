@@ -80,7 +80,7 @@ export default function Home() {
               <img className="w-full h-full object-cover" alt="Global network and office management" src="https://sf16-sg.tiktokcdn.com/obj/eden-sg/ptvaeh7vbozps/20230314-142446.jpeg" referrerPolicy="no-referrer" />
               <div className="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/20 to-transparent"></div>
               <div className="absolute bottom-8 left-8 text-on-primary">
-                <div className="text-4xl font-extrabold tracking-tight">180,000+</div>
+                <div className="text-4xl font-extrabold tracking-tight">250,000+</div>
                 <div className="text-sm font-bold opacity-90 uppercase tracking-widest mt-2">Global Employees Managed</div>
               </div>
             </div>
@@ -89,7 +89,7 @@ export default function Home() {
                 바이트댄스(ByteDance)의 <br/>실전 경험이 녹아든 플랫폼
               </h2>
               <p className="text-lg text-on-surface-variant font-medium leading-relaxed mb-8">
-                SealSuite는 18만 명의 직원과 300개 이상의 글로벌 오피스를 단 30명의 IT 인력으로 완벽하게 관리하는 ByteDance의 운영 효율성에서 시작되었습니다.
+                SealSuite는 25만 명의 직원과 300개 이상의 글로벌 오피스를 단 25명의 IT 인력으로 완벽하게 관리하는 ByteDance의 운영 효율성에서 시작되었습니다.
               </p>
               <div className="space-y-6">
                 <div className="flex gap-4 p-6 bg-surface-container-lowest rounded-xl shadow-sm">
