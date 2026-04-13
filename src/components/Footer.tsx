@@ -1,4 +1,4 @@
-import { MapPin, Mail, Clock } from 'lucide-react';
+import { Mail, Clock } from 'lucide-react';
 
 export default function Footer() {
   return (
@@ -17,19 +17,13 @@ export default function Footer() {
 
           {/* Right side: Contact Info */}
           <div className="flex flex-col gap-4 text-slate-600 dark:text-slate-400">
-            <h3 className="text-lg font-bold text-slate-900 dark:text-slate-50 mb-2">Contact us</h3>
+            <h3 className="text-lg font-bold text-slate-900 dark:text-slate-50 mb-2">Contact info</h3>
             
             <div className="flex items-start gap-3">
-              <MapPin className="w-5 h-5 mt-0.5 flex-shrink-0 text-slate-500" />
+              <Mail className="w-5 h-5 mt-0.5 flex-shrink-0 text-slate-500" />
               <span className="text-sm font-medium leading-relaxed">
-                서울 송파구 송파대로 167, A동 504호
-              </span>
-            </div>
-            
-            <div className="flex items-center gap-3">
-              <Mail className="w-5 h-5 flex-shrink-0 text-slate-500" />
-              <span className="text-sm font-medium">
-                trest@trestu.com
+                제품문의: trest@trestu.com<br />
+                구매문의: sales@estc.co.kr
               </span>
             </div>
             
