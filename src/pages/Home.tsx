@@ -227,7 +227,7 @@ export default function Home() {
             <h2 className="text-4xl font-extrabold tracking-tight mb-4">유연한 요금제</h2>
             <p className="text-on-surface-variant text-lg font-medium">조직의 규모와 필요에 맞춰 합리적으로 선택하세요.</p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
             {/* Free Trial */}
             <div className="p-8 bg-surface-container-lowest rounded-xl border border-outline-variant/20 hover:border-primary/30 transition-colors flex flex-col h-full">
               <div className="h-28">
@@ -241,22 +241,9 @@ export default function Home() {
               </ul>
               <button onClick={() => setIsContactModalOpen(true)} className="w-full py-4 border-2 border-primary text-primary font-extrabold rounded-xl hover:bg-primary hover:text-on-primary transition-all mt-auto">체험 신청하기</button>
             </div>
-            {/* Business Edition */}
+            {/* Modular Pricing */}
             <div className="p-8 bg-primary text-on-primary rounded-xl shadow-2xl relative overflow-hidden ring-4 ring-primary/10 flex flex-col h-full">
               <div className="absolute top-5 right-5 bg-on-primary/20 px-3 py-1.5 rounded-lg text-[11px] font-extrabold uppercase tracking-widest">Recommended</div>
-              <div className="h-28">
-                <h3 className="text-xl font-extrabold mb-2">SaaS Business</h3>
-                <div className="text-4xl font-extrabold leading-tight">연간 250,000원</div>
-              </div>
-              <ul className="space-y-4 mb-10 text-sm font-bold flex-grow">
-                <li className="flex items-center gap-3"><span className="material-symbols-outlined text-xl">check</span> 전체 기능 액세스</li>
-                <li className="flex items-center gap-3"><span className="material-symbols-outlined text-xl">check</span> 엔터프라이즈 지원</li>
-                <li className="flex items-center gap-3"><span className="material-symbols-outlined text-xl">check</span> SLA 개런티</li>
-              </ul>
-              <button onClick={() => setIsContactModalOpen(true)} className="w-full py-4 bg-on-primary text-primary font-extrabold rounded-xl hover:bg-primary-container hover:text-on-primary transition-all shadow-xl mt-auto">상담 신청하기</button>
-            </div>
-            {/* Modular Pricing */}
-            <div className="p-8 bg-surface-container-lowest rounded-xl border border-outline-variant/20 hover:border-primary/30 transition-colors flex flex-col h-full">
               <div className="h-28">
                 <h3 className="text-xl font-extrabold mb-2">Modular Pricing</h3>
                 <div className="text-4xl font-extrabold">원하는 기능만 선택</div>
@@ -265,33 +252,33 @@ export default function Home() {
                 <li className="flex items-center justify-between gap-3">
                   <div className="flex items-center gap-3">
                     <span className="material-symbols-outlined text-xl">check</span>
-                    <span className="text-on-surface-variant">DLP</span>
+                    <span className="text-on-primary/90">DLP</span>
                   </div>
-                  <span className="text-primary font-extrabold text-base">문의</span>
+                  <span className="text-on-primary font-extrabold text-base">문의</span>
                 </li>
                 <li className="flex items-center justify-between gap-3">
                   <div className="flex items-center gap-3">
                     <span className="material-symbols-outlined text-xl">check</span>
-                    <span className="text-on-surface-variant">MDM</span>
+                    <span className="text-on-primary/90">MDM</span>
                   </div>
-                  <span className="text-primary font-extrabold text-base">문의</span>
+                  <span className="text-on-primary font-extrabold text-base">문의</span>
                 </li>
                 <li className="flex items-center justify-between gap-3">
                   <div className="flex items-center gap-3">
                     <span className="material-symbols-outlined text-xl">check</span>
-                    <span className="text-on-surface-variant">ZTNA</span>
+                    <span className="text-on-primary/90">ZTNA</span>
                   </div>
-                  <span className="text-primary font-extrabold text-base">문의</span>
+                  <span className="text-on-primary font-extrabold text-base">문의</span>
                 </li>
                 <li className="flex items-center justify-between gap-3">
                   <div className="flex items-center gap-3">
                     <span className="material-symbols-outlined text-xl">check</span>
-                    <span className="text-on-surface-variant">SD-WAN</span>
+                    <span className="text-on-primary/90">SD-WAN</span>
                   </div>
-                  <span className="text-primary font-extrabold text-base">문의</span>
+                  <span className="text-on-primary font-extrabold text-base">문의</span>
                 </li>
               </ul>
-              <button onClick={() => setIsContactModalOpen(true)} className="w-full py-4 bg-surface-container-highest text-on-surface font-extrabold rounded-xl hover:bg-surface-container-high transition-all mt-auto">상담 신청하기</button>
+              <button onClick={() => setIsContactModalOpen(true)} className="w-full py-4 bg-on-primary text-primary font-extrabold rounded-xl hover:bg-primary-container hover:text-on-primary transition-all shadow-xl mt-auto">상담 신청하기</button>
             </div>
           </div>
         </div>
